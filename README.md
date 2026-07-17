@@ -1,20 +1,6 @@
-## Hi there 👋
-![Learning C](https://shields.io)
-![JavaScript Junior](https://shields.io)
-![CSS Junior](https://shields.io)
-![HTML Junior](https://shields.io)
-
-<!--
-**AhmedShah29/AhmedShah29** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <img src="https://shields.io" alt="Learning C" />
+  <img src="https://shields.io" alt="JavaScript Junior" />
+  <img src="https://shields.io" alt="CSS Junior" />
+  <img src="https://shields.io" alt="HTML Junior" />
+</p>
