@@ -1,4 +1,8 @@
 ## Hi there 👋
+![Learning C](https://shields.io)
+![JavaScript Junior](https://shields.io)
+![CSS Junior](https://shields.io)
+![HTML Junior](https://shields.io)
 
 <!--
 **AhmedShah29/AhmedShah29** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
